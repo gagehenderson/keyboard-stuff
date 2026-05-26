@@ -19,17 +19,21 @@
 - Number row 1-0 -> F1 - F10
 - n -> Ctrl+Left (word jump left)
 - . -> Ctrl+Right (word jump right)
-- Delete-word (Ctrl+Bksp) -> tbd which key (suggest layer 1 + something near hjkl)
+- idx 40 (where Bksp lives on base) -> Ctrl+Bksp (delete-word)
 - More tbd
 
 ### Layer 2: Mouse (hold via RIGHT palm key)
 - hjkl -> mouse cursor Left / Down / Up / Right
 - f -> left click
 - d -> right click
-- g (hold) -> scroll-mode (while held, hjkl become scroll directions instead of cursor move)
+- g (hold) -> ShiftToLayer(3) for scroll-mode
 - Nothing else
 
-### Layers 3 - 7
+### Layer 3: Mouse scroll (hold via g on Layer 2)
+- hjkl -> scroll Left / Down / Up / Right
+- Everything else transparent (falls through to layer 2 then 0)
+
+### Layers 4 - 7
 Reserved
 
 ## Modifiers
@@ -73,9 +77,11 @@ Pick colors when executing LED phase.
 None right now. Spec covered by Chrysalis.
 
 ## Execution order
-1. Layer 1 build: hjkl arrows + F-row + commit
-2. Layer 2 build: mouse + commit
-3. Left palm = Layer 1 hold, Right palm = Layer 2 hold + commit
-4. Import via Chrysalis, live-test
-5. LED themes per layer + commit + import
-6. Revisit thumb cluster after a few days
+1. Base layer thumb cluster remap + commit
+2. Layer 1 build (nav + Fn + word jump + delete-word) + commit
+3. Layer 2 build (mouse) + commit
+4. Layer 3 build (scroll-mode) + commit
+5. Palm key + butterfly key layer triggers (left palm + left butterfly -> Layer 1, right palm -> Layer 2) + commit
+6. Import to Chrysalis, live-test
+7. LED themes per layer (one commit) + import
+8. Revisit anything broken / awkward
