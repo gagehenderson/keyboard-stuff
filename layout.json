@@ -254,13 +254,14 @@
         }
       },
       {
-        "code": 75,
+        "code": 225,
         "label": {
-          "base": {
-            "full": "Page Up",
-            "1u": "PgUp"
-          }
-        }
+          "base": "Shift"
+        },
+        "location": "left",
+        "categories": [
+          "modifier"
+        ]
       },
       {
         "code": 4,
@@ -378,13 +379,17 @@
         }
       },
       {
-        "code": 78,
+        "code": 224,
         "label": {
           "base": {
-            "full": "Page Down",
-            "1u": "PgDn"
+            "full": "Control",
+            "1u": "Ctrl"
           }
-        }
+        },
+        "location": "left",
+        "categories": [
+          "modifier"
+        ]
       },
       {
         "code": 29,

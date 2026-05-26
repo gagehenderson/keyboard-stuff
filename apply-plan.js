@@ -95,6 +95,8 @@ L0[40] = clone(K.bksp);                     // LAlt (right cluster, 3rd from rig
 L0[54] = clone(K.shiftToLayer(1));          // left palm -> ShiftTo L1 (was target=2)
 L0[56] = clone(K.lgui);                     // right cluster 4th-from-right (was RShift / Transparent) -> Cmd
 L0[57] = clone(K.shiftToLayer(2));          // right palm -> ShiftTo L2 (mouse)
+L0[32] = clone(K.lshift);                   // PgUp -> LShift
+L0[48] = clone(K.lctrl);                    // PgDn -> LCtrl
 
 // idx 38 (Esc), idx 41 (AltGr), idx 55 (LShift), idx 8 (RCtrl), idx 24 (Space) -> unchanged
 
