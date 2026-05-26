@@ -14,7 +14,7 @@
 - Right-thumb Shift -> Transparent (left Shift only)
 - See "Thumb cluster" below
 
-### Layer 1: Nav + Function (hold via LEFT palm key OR left cluster pos 1)
+### Layer 1: Nav + Function (hold via LEFT palm key)
 - hjkl -> Left / Down / Up / Right
 - Number row 1-0 -> F1 - F10
 - n -> Ctrl+Left (word jump left)
@@ -44,7 +44,7 @@ Reserved
 ## Thumb cluster + butterfly keys
 
 Left cluster (4 keys, positions 1 - 4 left to right):
-- Pos 1 (was LCtrl, idx 7): Layer 1 hold (second trigger alongside left palm)
+- Pos 1 (was LCtrl, idx 7): LCtrl (revert to factory; L1 reached via left palm only)
 - Pos 2 (was Bksp, idx 23): Space (gaming Space, lets left thumb hit Space while right thumb on mouse)
 - Pos 3 (was LCmd / Win, idx 39): LAlt
 - Pos 4 (was LShift, idx 55): unchanged (LShift)
@@ -55,7 +55,7 @@ Right cluster (4 keys, positions 1 - 4 from right):
 - Pos 3 from right (was LAlt, idx 40): Backspace
 - Pos 4 from right (was RShift, idx 56): LCmd
 
-Acknowledged: Ctrl access is right-side only. Acceptable.
+Ctrl access: left thumb cluster pos 1 + PgDn position (idx 48) + right cluster pos 1.
 
 Non-cluster middle keys:
 - idx 38 (Esc, left): unchanged (Gage uses this position for Esc)

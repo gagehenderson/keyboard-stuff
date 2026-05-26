@@ -88,7 +88,7 @@ const clone = (x) => JSON.parse(JSON.stringify(x));
 const L0 = data.keymaps[0];
 
 L0[6] = clone(K.transparent);               // LED -> neutralize
-L0[7] = clone(K.shiftToLayer(1));           // LCtrl (left butterfly, left cluster pos 1) -> ShiftTo L1
+L0[7] = clone(K.lctrl);                     // left cluster pos 1 -> LCtrl (factory was LCtrl; L1 still reachable via left palm)
 L0[23] = clone(K.space);                    // Bksp (left cluster pos 2) -> Space (gaming)
 L0[39] = clone(K.lalt);                     // LCmd (left cluster pos 3) -> Alt
 L0[40] = clone(K.bksp);                     // LAlt (right cluster, 3rd from right) -> Backspace

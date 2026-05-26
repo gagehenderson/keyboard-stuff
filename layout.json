@@ -61,16 +61,16 @@
         ]
       },
       {
-        "code": 17451,
+        "code": 224,
         "label": {
-          "hint": "ShiftTo",
-          "base": "#1"
+          "base": {
+            "full": "Control",
+            "1u": "Ctrl"
+          }
         },
-        "target": 1,
-        "rangeStart": 17450,
+        "location": "left",
         "categories": [
-          "layer",
-          "shifttolayer"
+          "modifier"
         ]
       },
       {
