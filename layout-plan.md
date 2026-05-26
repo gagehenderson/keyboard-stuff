@@ -17,6 +17,8 @@
 ### Layer 1: Nav + Function (hold via LEFT palm key)
 - hjkl -> Left / Down / Up / Right
 - Number row 1-0 -> F1 - F10
+- n -> Ctrl+Left (word jump left)
+- . -> Ctrl+Right (word jump right)
 - More tbd
 
 ### Layer 2: Mouse (hold via RIGHT palm key)
