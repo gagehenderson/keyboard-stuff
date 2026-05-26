@@ -60,6 +60,7 @@ Acknowledged: Ctrl access is right-side only. Acceptable.
 Non-cluster middle keys:
 - idx 38 (Esc, left): unchanged (Gage uses this position for Esc)
 - idx 41 (AltGr, right): unchanged for now (don't care)
+- idx 6 (LED key, factory cycles through effects): neutralize to Transparent. Accidental press won't break colormap. True on/off toggle = Phase 4 backlog (active effects list is compile-time, needs custom firmware).
 
 ## Palm keys
 - Left palm (idx 54) = Layer 1 hold (Nav + Fn)
@@ -67,14 +68,19 @@ Non-cluster middle keys:
 - Factory has both palms pointing to layer target=2 (FUNCTION). Right palm needs re-target to layer for Mouse. Left palm keeps target.
 
 ## LEDs
-Per-layer indicator. Color while layer held = layer identity.
-- Layer 0: tbd (probably dim / off-white)
-- Layer 1 (nav): tbd
-- Layer 2 (mouse): tbd
-Pick colors when executing LED phase.
+Solid color per layer. ColormapEffect plugin. Strategy: cohesive with walnut wood (warm) + cool contrast on action layers.
+
+| Layer | Color | Hex |
+|---|---|---|
+| 0 base | dim warm white | #403A32 |
+| 1 nav | cool teal | #106E6A |
+| 2 mouse | magenta / violet | #772257 |
+| 3 scroll | acid lime | #8B960A |
+
+Iterate to taste after first import.
 
 ## Phase 4 candidates
-None right now. Spec covered by Chrysalis.
+- True LED on/off toggle on LED key (requires compile-time edit to active effects list = [LEDOff, ColormapEffect] only). Neutralized in Phase 3.
 
 ## Execution order
 1. Base layer thumb cluster remap + commit
