@@ -20,6 +20,7 @@
 - n -> Ctrl+Left (word jump left)
 - . -> Ctrl+Right (word jump right)
 - idx 40 (where Bksp lives on base) -> Ctrl+Bksp (delete-word)
+- r -> `{`, t -> `[`, y -> `]`, u -> `}` (brackets + braces on top row)
 - More tbd
 
 ### Layer 2: Mouse (hold via RIGHT palm key)

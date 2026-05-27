@@ -59,6 +59,12 @@ const K = {
   // F-keys, HID 58..69 = F1..F12
   fkey: (n) => ({ code: 57 + n, label: { base: "F" + n } }),
 
+  // Brackets / braces (HID 47 = [, 48 = ])
+  lbracket: { code: 47, label: { base: "[", shifted: "{" } },
+  rbracket: { code: 48, label: { base: "]", shifted: "}" } },
+  lbrace: { code: 47 + MOD.shift, label: { hint: null, base: "{" }, categories: ["with-modifiers", "shift"], baseCode: 47 },
+  rbrace: { code: 48 + MOD.shift, label: { hint: null, base: "}" }, categories: ["with-modifiers", "shift"], baseCode: 48 },
+
   // Layer triggers (rangeStart 17450 = ShiftToLayer; 17408 = LockToLayer)
   shiftToLayer: (target) => ({
     code: 17450 + target,
@@ -119,6 +125,12 @@ L1[61] = clone(K.ctrlArrowR);  // . -> Ctrl+Right
 
 // Delete-word on base-Bksp position
 L1[40] = clone(K.ctrlBksp);    // (where Bksp lives at base, on Layer 1 sends Ctrl+Bksp)
+
+// Brackets + braces on top row (QWERTY positions r t y u)
+L1[20] = clone(K.lbrace);      // r -> {
+L1[21] = clone(K.lbracket);    // t -> [
+L1[26] = clone(K.rbracket);    // y -> ]
+L1[27] = clone(K.rbrace);      // u -> }
 
 data.keymaps[1] = L1;
 
